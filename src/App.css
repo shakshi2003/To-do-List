@@ -1,38 +1,99 @@
+/* App Card */
 .App {
+  width: 420px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
   text-align: center;
+  font-family: "Poppins", sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Title */
+.App h2 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #333;
+  letter-spacing: 1px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Input */
+.App input {
+  width: 70%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.App input:focus {
+  border-color: #3182ce;
+  box-shadow: 0px 0px 8px rgba(49, 130, 206, 0.4);
+}
+
+/* ✅ Add Button */
+.App > button {
+  background: #3182ce;   /* Blue */
   color: white;
+  padding: 10px 18px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
 }
 
-.App-link {
-  color: #61dafb;
+.App > button:hover {
+  background: #2563eb;
+  transform: translateY(-2px) scale(1.03);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Task List */
+.App ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Task Item */
+.App li {
+  background: #f9f9f9;
+  margin: 10px 0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 5px solid #3182ce;
+  transition: all 0.2s ease;
+}
+
+.App li:hover {
+  transform: translateX(4px);
+  background: #f1f1f1;
+}
+
+/* ✅ Delete Button (fixed selector) */
+.App li button {
+  background: #e63946 !important;  /* 🔴 Strong red */
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.App li button:hover {
+  background: #c53030 !important;  /* Darker Red */
+  transform: scale(1.05);
 }
